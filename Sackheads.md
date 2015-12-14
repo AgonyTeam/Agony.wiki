@@ -6,4 +6,5 @@ Globin Sackheads behave like Globins in vanilla rebirth, but the Sackheads are s
 Globin Sackheads exist in two variants:   
 * Based on normal Globin `id="24" subtype="1" variant="0"`   
 * Based on gazing Globin `id="24" subtype="1" variant="1"`   
+
 These two variants have no graphical differences, since they use the same anm2 file.
