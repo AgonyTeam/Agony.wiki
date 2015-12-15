@@ -1,4 +1,5 @@
 #Sackheads
+[[test|Sackheads#fatty-sackhead]]
 ##Globin Sackhead ![](http://i.imgur.com/g14B6z5.png?1)
 ###General
 Globin Sackheads behave like Globins in vanilla rebirth, but the Sackheads are slightly faster than Globins and have a bit less health. They appear in Basement/Cellar.
