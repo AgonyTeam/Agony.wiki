@@ -14,3 +14,9 @@ These two variants have no graphical differences, since they use the same anm2 f
 Fatty Sackeheads are the mostly the same as their vanilla counterparts. Like the Globin Sackheads, the Fatty Sackheads are slightly faster, but this time they have more health than the entity they're based on. They appear in Basement/Cellar.
 ###Technical
 There is only one variant of the Fatty Sackheads and it's based on the normal Fatties. (`id="208" subtype="13" variant="0"`)
+
+##Gaper Sackhead ![](http://i.imgur.com/QdjHSWG.png)
+###General
+Gaper Sackheads have a bit more health than their vanilla counterparts and are a tiny bit faster. It's easy to confuse them with Globin Sackheads, since their sprites look pretty similar. They appear in Basement/Cellar.
+###Technical
+Like the Fatty Sackheads the Gaper Sackheads only have one variant and it's based on the Frowning Gapers. (`id="10" subtype="1" variant="0"`)
