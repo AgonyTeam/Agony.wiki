@@ -3,4 +3,4 @@
 [[Monsters|Monsters]]      [[Bosses|Bosses]]      [[Other|Other]]
 
                       ![](http://i.imgur.com/Etl1TA5.png?1)   
-                       [[Home|Home]]
+                      [[Home|Home]]
