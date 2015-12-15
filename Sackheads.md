@@ -1,5 +1,4 @@
 #Sackheads
-[[test|Sackheads#fatty-sackhead]]
 ##Globin Sackhead ![](http://i.imgur.com/g14B6z5.png?1)
 ###General
 Globin Sackheads behave like Globins in vanilla rebirth, but the Sackheads are slightly faster than Globins and have a bit less health. They appear in Basement/Cellar.
@@ -27,3 +26,12 @@ Like the Fatty Sackheads the Gaper Sackheads only have one variant and it's base
 Mulligan Sackheads have more health and are a bit slower than vanilla Mulligans. They can get replaced by vanilla Mulligoons or Mullibooms and they appear in Basement/Cellar.
 ###Technical
 This type of Sackhead, too, has only one variant and it's based on Mulligans. (`id="16" subtype="1" variant="0"`)
+
+##Walking Host Sackhead ![](http://i.imgur.com/2Csy5KZ.png)
+###General
+Walking Host Sackheads are based on Flesh Mobile Hosts. The Sackheads have almost double as much health as the vanilla entities and are way 1.5x as fast. (Because the Mobile Hosts are pretty slow, the speed increase is approximately as fast as the speed of Gaper Sackheads.) They appear in Basement/Cellar.
+###Technical
+Once again there is only one variant of the Sackhead. (`id="247" subtype="1" variant="0"`)
+
+##Unused Sackhead
+There currently is one unused and unimplemented Sackhead. It's based on Mobile Hosts (`id="204" subtype="1" variant="0"`), but no stats were changed. The anm2 file exists (`204.000_sackhead.anm2`), but leads to not existing spritesheets.
