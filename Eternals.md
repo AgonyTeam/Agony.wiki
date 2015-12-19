@@ -6,6 +6,7 @@ Typical characteristics of eternal enemies are:
 * Faster Speed
 * Stronger Attacks (e.g. shooting three times in a row instead of once)
 * Bleached gfx
+The idea originates from the Eternal Update for the original BOI.
 
 ##Enemy List
                      ![](http://i.imgur.com/ik3h6Dj.png?1)                                                    ![](http://i.imgur.com/5UU5cYq.png?1)      
@@ -81,3 +82,8 @@ Typical characteristics of eternal enemies are:
                  ![](http://i.imgur.com/a06inG3.png?1)                                         ![](http://i.imgur.com/jq41EDL.png?1)   
                   Mega Maw                                           Adversary   
 `id="262" variant="0" subtype="5"`   `id="268" variant="0" subtype="5"`   
+##Unused
+Currently there are two unused eternal Bosses:
+* Eternal Lamb
+* Eternal Mama Gurdy
+Both entities have sprites and a anm2 file, but only Eternal Mama Gurdy is available in the entities2.xml. (`id="266" variant="0" subtype="5"`)
