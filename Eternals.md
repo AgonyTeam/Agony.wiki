@@ -8,15 +8,19 @@ Typical characteristics of eternal enemies are:
 * Bleached gfx
 
 ##Enemy List
-                     ![](http://i.imgur.com/ik3h6Dj.png?1)                                                    ![](http://i.imgur.com/5UU5cYq.png?1)                                                    ![](http://i.imgur.com/42AP7vv.png?1)      
-                  Psy Tumor                                              Tumor                                           Nightcrawler   
-`id="253" variant="0" subtype="5"`   `id="229" variant="0" subtype="5"`   `id="255" variant="0" subtype="1"`   
+                     ![](http://i.imgur.com/ik3h6Dj.png?1)                                                    ![](http://i.imgur.com/5UU5cYq.png?1)      
+                  Psy Tumor                                              Tumor   
+`id="253" variant="0" subtype="5"`   `id="229" variant="0" subtype="5"`   
 
-                       ![](http://i.imgur.com/4z4VosD.png?1)   
-                 Roundworm   
-`id="244" variant="0" subtype="1"`   
+                       ![](http://i.imgur.com/4z4VosD.png?1)                                                     ![](http://i.imgur.com/42AP7vv.png?1)   
+                 Roundworm                                        Nightcrawler   
+`id="244" variant="0" subtype="1"`   `id="255" variant="0" subtype="1"`   
 ##Boss List
-                  ![](http://i.imgur.com/TSrTSfz.png?1)                                        ![](http://i.imgur.com/ZrfGows.png?1)                                         ![](http://i.imgur.com/hDiCsCu.png?1)   
-               Polycephalus                                          The Gate                                          "Bright" One   
-`id="269" variant="0" subtype="5"`   `id="263" variant="0" subtype="5"`   `id="267" variant="0" subtype="5"`   
+                  ![](http://i.imgur.com/TSrTSfz.png?1)                                        ![](http://i.imgur.com/ZrfGows.png?1)   
+               Polycephalus                                          The Gate   
+`id="269" variant="0" subtype="5"`   `id="263" variant="0" subtype="5"`   
+
+                      ![](http://i.imgur.com/hDiCsCu.png?1)   
+                "Bright" One   
+`id="267" variant="0" subtype="5"`   
  
