@@ -36,7 +36,24 @@ Typical characteristics of eternal enemies are:
                       Squirt                                                   Dinga   
 `id="220" variant="0" subtype="13"`   `id="223" variant="13" subtype="13"`   
 
+                       ![](http://i.imgur.com/RrOzcQK.png?1)
+                                                  ![](http://i.imgur.com/IgVR1Uu.png?1)   
+                    Half Sack                                              Blubber   
+`id="211" variant="0" subtype="15"`   `id="210" variant="0" subtype="15"`   
 
+                       ![](http://i.imgur.com/5ukB1hg.png?1)
+                                                  ![](http://i.imgur.com/HMi4RJG.png)   
+                    Fat Sack                                                 Fatty     
+`id="209" variant="0" subtype="15"`   `id="208" variant="0" subtype="15"`   
+
+                       ![](http://i.imgur.com/73KNSog.png?1)
+                                                    ![](http://i.imgur.com/IrYALSk.png)   
+                     Wizoob                                                 Ragling     
+`id="219" subtype="1" variant="0"`   `id="246" variant="0" subtype="1"`   
+
+                       ![](http://i.imgur.com/O4qI72l.png)   
+                   Pale Fatty     
+`id="208" variant="1" subtype="15"`   
 
 
 ##Boss List
@@ -44,7 +61,7 @@ Typical characteristics of eternal enemies are:
                Polycephalus                                          The Gate   
 `id="269" variant="0" subtype="5"`   `id="263" variant="0" subtype="5"`   
 
-                    ![](http://i.imgur.com/hDiCsCu.png?1)   
-                "Bright" One   
-`id="267" variant="0" subtype="5"`   
+                    ![](http://i.imgur.com/hDiCsCu.png?1)                                                  ![](http://i.imgur.com/IIHxEeb.png)   
+                "Bright" One                                            Gurgling   
+`id="267" variant="0" subtype="5"`   `id="237" variant="1" subtype="13" (boss)` & `variant="0" (not boss)"`   
  
