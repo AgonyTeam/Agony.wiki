@@ -5,7 +5,7 @@ Typical characteristics of eternal enemies are:
 * More health
 * Faster Speed
 * Stronger Attacks (e.g. shooting three times in a row instead of once)
-* Bleached gfx
+* Bleached gfx   
 The idea originates from the Eternal Update for the original BOI.
 
 ##Enemy List
