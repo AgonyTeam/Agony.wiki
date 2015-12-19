@@ -9,3 +9,7 @@ Typical characteristics of eternal enemies are:
 ##Enemy List
 
 ##Boss List
+                  ![](http://i.imgur.com/TSrTSfz.png?1)                                        ![](http://i.imgur.com/ZrfGows.png?1)   
+               Polycephalus                                          The Gate   
+`id="269" variant="0" subtype="5"`   `id="263" variant="0" subtype="5"`   
+ 
