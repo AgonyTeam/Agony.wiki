@@ -85,5 +85,5 @@ The idea originates from the Eternal Update for the original BOI.
 ##Unused
 Currently there are two unused eternal Bosses:
 * Eternal Lamb
-* Eternal Mama Gurdy
+* Eternal Mama Gurdy   
 Both entities have sprites and a anm2 file, but only Eternal Mama Gurdy is available in the entities2.xml. (`id="266" variant="0" subtype="5"`)
