@@ -63,5 +63,21 @@ Typical characteristics of eternal enemies are:
 
                     ![](http://i.imgur.com/hDiCsCu.png?1)                                                  ![](http://i.imgur.com/IIHxEeb.png)   
                 "Bright" One                                            Gurgling   
-`id="267" variant="0" subtype="5"`   `id="237" variant="1" subtype="13" (boss)` & `variant="0" (not boss)"`   
+`id="267" variant="0" subtype="5"`   `id="237" variant="1" subtype="13" (boss)`   
+                                                            `id="237" variant="0" subtype="13" (not boss)`   
+
+                  ![](http://i.imgur.com/Fm0FbR0.png?1)                                            ![](http://i.imgur.com/VFYix8h.png)   
+                      Cage                                               Mega Fatty   
+`id="265" variant="0" subtype="5"`   `id="264" variant="0" subtype="5"`   
+
+                     ![](http://i.imgur.com/13p3U2P.png?1)                                                ![](http://i.imgur.com/jVpAbRh.png?1)   
+                     Dingle                                                  Haunt   
+`id="261" variant="0" subtype="5"`   `id="260" variant="0" subtype="5"`   
  
+      ![](http://i.imgur.com/RpuwvU8.png)                   ![](http://i.imgur.com/DTERT13.png)   
+                       Uriel                                                   Gabriel   
+`id="271" variant="0" subtype="5"`   `id="272" variant="0" subtype="5"`   
+
+                 ![](http://i.imgur.com/a06inG3.png?1)                                         ![](http://i.imgur.com/jq41EDL.png?1)   
+                  Mega Maw                                           Adversary   
+`id="262" variant="0" subtype="5"`   `id="268" variant="0" subtype="5"`   
