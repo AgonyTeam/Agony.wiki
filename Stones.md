@@ -24,7 +24,7 @@ Stone enemies are invincible and knockback reduced versions of vanilla rebirth m
                         ![](http://i.imgur.com/exhwGxe.png?1)
                                                    ![](http://i.imgur.com/sfBr2uU.png)   
                    Roundworm                                             Swarmer   
-`---------UNIMPLEMENTED---------`   `---------UNIMPLEMENTED---------`   
+`-----------UNIMPLEMENTED-----------`   `-----------UNIMPLEMENTED-----------`   
 
                        ![](http://i.imgur.com/aymmCPK.png)
                                                  ![](http://i.imgur.com/vbIz6Kb.png?1)   
