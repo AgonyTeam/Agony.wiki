@@ -1,5 +1,52 @@
 #Stone Enemies
 ##General
 Stone enemies are invincible and knockback reduced versions of vanilla rebirth monsters. They behave exactly like their rebirth counterparts, but they don't shut doors. The graphics are tinted grey to resemble stone.
+
 ##Enemy List
-TODO: *List with Pictures of every enemy and its id, variant and subtype*
+                        ![](http://i.imgur.com/ey5v4wQ.png?1)                                                      ![](http://i.imgur.com/7yb6Bw3.png?1)      
+                        Dingle                                              Nightcrawler   
+`id="261" variant="0" subtype="111"`   `id="255" variant="0" subtype="111"`   
+
+                          ![](http://i.imgur.com/lIct8yo.png?1)                                                ![](http://i.imgur.com/mYIuAxY.png)   
+                        Keeper                                                Larry Jr.   
+`id="86" variant="0" subtype="111"`   `id="19" variant="0" subtype="111"`   
+
+                         ![](http://i.imgur.com/wsBWUAq.png?1)
+                                                ![](http://i.imgur.com/m3q8JFq.png?1)   
+                         Lump                                                    Pin  
+`id="56" variant="0" subtype="111"`   `id="62" variant="0" subtype="111"`   
+
+                      ![](http://i.imgur.com/BjUky7T.png?1)
+                                             ![](http://i.imgur.com/JpLxINO.png?1)   
+                    Polycephalus                                      Red Host   
+`id="269" variant="1" sutbype="111"`   `id="27" variant="1" subtype="111"`   
+
+                        ![](http://i.imgur.com/exhwGxe.png?1)
+                                                   ![](http://i.imgur.com/sfBr2uU.png)   
+                   Roundworm                                             Swarmer   
+`id="260" variant="10" subtype="13"--`   `id="217" variant="13" subtype="13"--`   
+
+                       ![](http://i.imgur.com/aymmCPK.png)
+                                                 ![](http://i.imgur.com/vbIz6Kb.png?1)   
+                       Hollow                                                      Trite   
+`id="19" variant="1" subtype="111"`   `id="29" variant="2" subtype="111"`   
+
+                      ![](http://i.imgur.com/6ilC4H9.png?1)
+                                                ![](http://i.imgur.com/e4qYNVZ.png?1)   
+                         Husk                                                    Horf   
+`id="67" variant="1" subtype="111"`   `id="12" variant="0" subtype="111"`   
+
+                       ![](http://i.imgur.com/c7K67Y2.png?1)
+                                         ![](http://i.imgur.com/jISb7m2.png)   
+                    Half Sack                                                 Gurdy     
+`id="211" variant="0" subtype="111"`   `id="36" variant="0" subtype="111"`   
+
+                  ![](http://i.imgur.com/pBONptT.png)
+                                      ![](http://i.imgur.com/Rff7b7b.png?1)   
+                       Chub                                                   Dinga     
+`id="28" variant="0" subtype="111"`   `id="223" variant="0" subtype="111"`   
+
+                       ![](http://i.imgur.com/govOPjb.png)                                                      ![](http://i.imgur.com/XeaABCT.png)      
+                    Fat Sack                                              Pale Fatty   
+`id="209" variant="0" subtype="111"`   `id="208" variant="1" subtype="111"`   
+
