@@ -21,10 +21,6 @@ Stone enemies are invincible and knockback reduced versions of vanilla rebirth m
                     Polycephalus                                      Red Host   
 `id="269" variant="1" sutbype="111"`   `id="27" variant="1" subtype="111"`   
 
-                        ![](http://i.imgur.com/exhwGxe.png?1)
-                                                   ![](http://i.imgur.com/sfBr2uU.png)   
-                   Roundworm                                             Swarmer   
-`-----------UNIMPLEMENTED-----------`   `-----------UNIMPLEMENTED-----------`   
 
                        ![](http://i.imgur.com/aymmCPK.png)
                                                  ![](http://i.imgur.com/vbIz6Kb.png?1)   
@@ -50,3 +46,9 @@ Stone enemies are invincible and knockback reduced versions of vanilla rebirth m
                     Fat Sack                                              Pale Fatty   
 `id="209" variant="0" subtype="111"`   `id="208" variant="1" subtype="111"`   
 
+##Unimplemented
+There are currently two unimplemented stone enemies with sprites and animations:   
+                        ![](http://i.imgur.com/exhwGxe.png?1)
+                                                   ![](http://i.imgur.com/sfBr2uU.png)   
+                   Roundworm                                             Swarmer   
+`-----------UNIMPLEMENTED-----------`   `-----------UNIMPLEMENTED-----------`   
