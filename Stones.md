@@ -1,6 +1,6 @@
 #Stone Enemies
 ##General
-Stone enemies are invincible and knockback reduced versions of vanilla rebirth monsters. They behave exactly like their rebirth counterparts, but they don't shut doors. The graphics are tinted grey to resemble stone.
+Stone enemies (sometimes also called "Guardians") are invincible and knockback reduced versions of vanilla rebirth monsters. They behave exactly like their rebirth counterparts, but they don't shut doors. The graphics are tinted grey to resemble stone.
 
 ##Enemy List
                         ![](http://i.imgur.com/ey5v4wQ.png?1)                                                      ![](http://i.imgur.com/7yb6Bw3.png?1)      
@@ -45,6 +45,19 @@ Stone enemies are invincible and knockback reduced versions of vanilla rebirth m
                        ![](http://i.imgur.com/govOPjb.png)                                                      ![](http://i.imgur.com/XeaABCT.png)      
                     Fat Sack                                              Pale Fatty   
 `id="209" variant="0" subtype="111"`   `id="208" variant="1" subtype="111"`   
+
+                         ![](http://i.imgur.com/Pw8WorF.png)                                                          ![](http://i.imgur.com/4UsT1xg.png)      
+                Frowning Gaper                                            Clotty   
+`id="10" variant="111" subtype="0"`   `id="15" variant="111" subtype="0"`   
+
+                        ![](http://i.imgur.com/BwM6qym.png)                                                          ![](http://i.imgur.com/4YWBfPZ.png)      
+                     Mulliboom                                                  Dip   
+`id="16" variant="2" subtype="1"`   `id="217" variant="0" subtype="111"`   
+
+                        ![](http://i.imgur.com/RaEE1oo.png)                                                          ![](http://i.imgur.com/Nb6yPlS.png)      
+                       Bony                                                      Squirt   
+`id="227" variant="111" subtype="0"`   `id="220" variant="111" subtype="0"`   
+
 
 ##Unimplemented
 There are currently two unimplemented stone enemies with sprites and animations:   
