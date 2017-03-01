@@ -1,8 +1,8 @@
-   ![](http://i.imgur.com/g14B6z5.png?1) [[Active Items|Active Items]]
+   ![](http://i.imgur.com/syFPvFj.png) [[Active Items|Active Items]]
 
-   ![](http://i.imgur.com/g14B6z5.png?1) [[Passive Items|Passive Items]]
+   ![](http://i.imgur.com/buhvP0u.png) [[Passive Items|Passive Items]]
 
-   ![](http://i.imgur.com/g14B6z5.png?1) [[Familiars|Familiars]]
+   ![](http://i.imgur.com/vzcNooR.png) [[Familiars|Familiars]]
 
-   ![](http://i.imgur.com/g14B6z5.png?1) [[Trinkets|Trinkets]]
+   ![](http://i.imgur.com/giCplhr.png) [[Trinkets|Trinkets]]
 
