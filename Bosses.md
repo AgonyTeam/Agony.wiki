@@ -1,2 +1,0 @@
-![](http://i.imgur.com/TSrTSfz.png?1)      ![](http://i.imgur.com/hC3zmBA.png)      ![](http://i.imgur.com/8vxMld1.png?1)      ![](http://i.imgur.com/0fQ1B5v.png?1)      
-  [[Eternals|Eternals#boss-list]]             [[Posthumous Centipede|PotatoBoss]]            [[Aether|Aether]]      [[Wall Spider Boss|WallSpiderBoss]]
