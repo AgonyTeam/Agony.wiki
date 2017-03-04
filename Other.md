@@ -1,2 +1,3 @@
-        ![](http://i.imgur.com/CTZU3rU.png?1)                   ![](http://i.imgur.com/s26pTWW.png?1)           ![](http://i.imgur.com/x4byPeu.png?1)             ![](http://vignette2.wikia.nocookie.net/undertale/images/9/9e/Spr_dummymad_0.png/revision/latest?cb=20160207070314)   
-[[Diamond Coin|Diamond]]      [[Spikeblocks|Spikeblocks]]       [[Props|Props]]       [[Dummies|Dummies]]
+         ![](http://i.imgur.com/s26pTWW.png?1)       
+
+      [[Spikeblocks|Spikeblocks]]  
