@@ -1,3 +1,3 @@
-   ![](http://i.imgur.com/42AP7vv.png?1)
+   ![](http://i.imgur.com/0y4AkwJ.png)
 
 [[Joseph|Joseph]]
