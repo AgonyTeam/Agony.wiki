@@ -1,3 +1,3 @@
-         ![](http://i.imgur.com/s26pTWW.png?1)       
+         ![](http://i.imgur.com/QfCArz7.png)       
 
-      [[Spikeblocks|Spikeblocks]]  
+      [[Beggars|Beggars]]  
