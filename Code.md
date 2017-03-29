@@ -52,9 +52,9 @@ Copies `SpecialOne` and `RigidMind` variables from `originData` to `targetData`.
 ### `table Agony:getCurrentItems(table pool)`
 Takes an optional table with itemIds.   
 Returns all items the player currently has. If a `pool` was given, it'll only return items that are also in the `pool`.
-### `Agony:AddFlags(int flagSource, int flags)`
-Adds `flags` to `flagSource`.
+### `int Agony:AddFlags(int flagSource, int flags)`
+Adds `flags` to `flagSource` and returns the value.
 ### `boolean Agony:HasFlags(int flagSource, int flags)`
 Checks if `flagSource` has `flags`.
-### `Agony:ClearFlags(int flagSource, int flags)`
-Removes `flags` from `flagSource`.
+### `int Agony:ClearFlags(int flagSource, int flags)`
+Removes `flags` from `flagSource` and returns the value.
