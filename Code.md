@@ -1,12 +1,60 @@
 ### `Agony:SaveNow()`
 Writes the data stored in the `saveData` table to the savefile.
 
-### ``
-### ``
-### ``
-### ``
-### ``
-### ``
-### ``
-### ``
+### `Agony:AddEternal(int EntityType, int Variant, string Name)`
+Adds an entry to the `EternalsList` table.
 
+### `table Agony:getEternalsList()`
+Returns the `EternalsList` table.
+
+### `Agony:redoSpawnList()`
+Instructs the game to recreate the respawn tables used for respawning entities.
+
+
+### `Entity Agony:getNearestEnemy(Entity sourceEnt, table whiteList, table blackList)`
+Takes a source Entity and two optional tables, a `blackList` and a `whiteList`. Each entry of a list consists of an EntityType.   
+For Example:   
+```Lua
+whiteList = { 4,
+5,
+6,
+EntityType.ENTITY_CLOTTY
+}
+```
+The `blackList` also has a special `mode` entry that can tell the function to do specific built-in tasks.   
+Usage of modes:   
+```Lua
+blackList = { 
+mode = "only_same_ent"
+}
+```
+All currently available modes:
+`only_same_ent`: The function will only return the nearest entity that has the same Type, Variant and SubType as the source.   
+Returns the nearest entity to another entity or, if there is none, the source Entity.
+### `Entity Agony:getFurthestEnemy(Entity sourceEnt, table whiteList, table blackList)`
+Same as [`Agony:getNearestEnemy()`](#entity-agonygetnearestenemyentity-sourceent-table-whitelist-table-blacklist), but returns the furthest away entity.
+### `Agony:AnimGiantBook(string bookSprite, string animName, string customAnm2)`
+Plays a Giant Book animation.   
+Takes the sprite's filename, the name of the animation that should be played and optionally the name of a anm2 file (uses `giantbook.anm2` if it's not specified).   
+All files that are used need to be in `/resources/gfx/ui/giantbook/`. If they are in a different folder that is in that directory, it needs to be specifies in the argument.
+For Example:   
+```Lua
+Agony:AnimGiantBook("examplefolder/examplefile.png", "example", "custom.anm2")
+```
+This will play the `example` animation from `/resources/gfx/ui/giantbook/custom.anm2` with `/resources/gfx/ui/giantbook/examplefolder/examplefile.png` as the sprite.
+### `Sprite, int Agony:addToRender(string anm2, string animName, Vector pos, int fps)`
+Adds an animation to the render queue.
+Takes a path to an animation file and an animation name. Optional arguments is the position and the fps.
+Position defaults to `Vector(0,0)` and the fps to `60`.   
+Returns a Sprite and the index of the animation in the queue.
+### `Agony:dataCopy(data originData, data targetData)`
+Copies `SpecialOne` and `RigidMind` variables from `originData` to `targetData`.
+### `table Agony:getCurrentItems(table pool)`
+Takes an optional table with itemIds.   
+Returns all items the player currently has. If a `pool` was given, it'll only return items that are also in the `pool`.
+### `Agony:AddFlags(int flagSource, int flags)`
+Adds `flags` to `flagSource`.
+### `boolean Agony:HasFlags(int flagSource, int flags)`
+Checks if `flagSource` has `flags`.
+### `Agony:ClearFlags(int flagSource, int flags)`
+Removes `flags` from `flagSource`.
