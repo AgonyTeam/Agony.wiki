@@ -6,11 +6,8 @@
 ***
 ![](http://i.imgur.com/AlerwiT.png) [[Items|Items]]  
 ***
-![](http://i.imgur.com/mq0EnZn.png?1) [[Pickups|Pickups]]  
+![](http://i.imgur.com/mq0EnZn.png?1)  [[Pickups|Pickups]]  
 ***
 ![](http://i.imgur.com/QfCArz7.png) [[Other|Other]]  
 ***
 ![](https://hydra-media.cursecdn.com/bindingofisaacrebirth.gamepedia.com/e/eb/Red_Patch_Icon.png) [[Code|Code]]  
-
-
-              
