@@ -2,7 +2,7 @@
 
    ![](http://i.imgur.com/buhvP0u.png) [[Passive Items|Passive Items]]
 
-   ![](http://i.imgur.com/vzcNooR.png) [[Familiars|Familiars]]
+   ![](http://i.imgur.com/I4qzzOD.png) [[Familiars|Familiars]]
 
-   ![](http://i.imgur.com/giCplhr.png) [[Trinkets|Trinkets]]
+   ![](http://i.imgur.com/zJozpeg.png) [[Trinkets|Trinkets]]
 
