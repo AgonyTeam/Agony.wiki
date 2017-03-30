@@ -40,7 +40,7 @@
 | [[Toy Hammer|Toy Hammer]] | ![](https://github.com/AgonyTeam/Agony/blob/ANewKindOfPain/resources/gfx/Items/Collectibles/collectibles_toyhammer.png?raw=true) | _Mysterious placeholder text_ | Isaac has a chance to fire tears which double the damage the enemy takes for a short time. |
 | [[Vomit Cake|Vomit Cake]] | ![](https://github.com/AgonyTeam/Agony/blob/ANewKindOfPain/resources/gfx/Items/Collectibles/collectibles_vomitcake.png?raw=true) | _Mysterious placeholder text_ | Isaac has a chance to spawn creep while firing. |
 | [[Wrath = Power|Wrath = Power]] | ![](https://github.com/AgonyTeam/Agony/blob/ANewKindOfPain/resources/gfx/Items/Collectibles/collectibles_wrathequalspower.png?raw=true) | _Mysterious placeholder text_ | Increases damage by 0.08 for every bomb Isaac has up to +7.92 damage at 99 bombs. |
-| [[Yeux Revolver|Yeux Revolver]] | ![](https://github.com/AgonyTeam/Agony/blob/ANewKindOfPain/resources/gfx/Items/Collectibles/collectibles_yeuxrevolver.png?raw=true) | _Mysterious placeholder text_ | Tears down, Damage up, Shotspeed way up. |
+| [[Yeux Revolver|Yeux Revolver]] | ![](https://github.com/AgonyTeam/Agony/blob/ANewKindOfPain/resources/gfx/Items/Collectibles/collectibles_yeuxRevolver.png?raw=true) | _Mysterious placeholder text_ | Tears down, Damage up, Shotspeed way up. |
 | [[You're a Big Guy|You're a Big Guy]] | ![](https://github.com/AgonyTeam/Agony/blob/ANewKindOfPain/resources/gfx/Items/Collectibles/collectibles_youreabigguy.png?raw=true) | _For you_ | Damage, Health and Size up. Tears down. |
 
 * ![](http://i.imgur.com/buhvP0u.png)
