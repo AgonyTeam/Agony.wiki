@@ -1,3 +1,6 @@
+### `Agony:calcTearVel(Vector sourcePos, Vector targetPos, float multiplier)`
+Returns a `Vector` pointing from `sourcePos` to `targetPos` with a length of `multiplier`.
+
 ### `Agony:SaveNow()`
 Writes the data stored in the `saveData` table to the savefile.
 
