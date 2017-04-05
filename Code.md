@@ -52,7 +52,7 @@ Position defaults to `Vector(0,0)` and the fps to `60`.
 Returns a Sprite and the index of the animation in the queue.
 ### `Agony:dataCopy(data originData, data targetData)`
 Copies `SpecialOne` and `RigidMind` variables from `originData` to `targetData`.
-### `table Agony:getCurrentItems(table pool)`
+### `table Agony:getCurrentItems(*table pool)`
 Takes an optional table with itemIds.   
 Returns all items the player currently has. If a `pool` was given, it'll only return items that are also in the `pool`.
 ### `int Agony:AddFlags(int flagSource, int flags)`
