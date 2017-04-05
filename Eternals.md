@@ -1,13 +1,7 @@
 #Eternal Enemies
 ##General
-Eternal enemies are harder versions of their vanilla rebirth counterparts.   
-Typical characteristics of eternal enemies are:
-* More health
-* Faster Speed
-* Stronger Attacks (e.g. shooting three times in a row instead of once)
-* Bleached gfx   
 
-The idea originates from the Eternal Update for the original BOI.
+Originating from the Eternal Update for the Vanilla Binding of Isaac game, Agony's Eternal enemies have similar characteristics, though are significantly rarer in contrast. Eternal enemies can be identified not only by their trademark bleached Champion skin, but will also have higher stats than normal (HP and speed) and stronger, more complex attacks.
 
 ##Enemy List
                        ![](http://i.imgur.com/4z4VosD.png?1)                                                      
