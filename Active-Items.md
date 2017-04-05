@@ -14,6 +14,6 @@ Upon use, rerolls one random item already in Isaac's possession.
 
 * ![](http://i.imgur.com/Mk2hc8G.png)
 **Triplopia**   _"Mysterious Placeholder Text"_  
-  0 room charge  
-Similar to Diplopia, Triplopia triples all pickups and collectibles present in the current room.
+  Instant Use
+Similar to Diplopia, Triplopia triples all pickups and collectibles present in the current room upon use, destroying it.
 ![](http://i.imgur.com/fxRp3Kf.png)
