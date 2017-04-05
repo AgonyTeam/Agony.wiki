@@ -14,7 +14,7 @@ Returns the `EternalsList` table.
 Instructs the game to recreate the respawn tables used for respawning entities.
 
 
-### `Entity Agony:getNearestEnemy(Entity sourceEnt, table whiteList, table blackList)`
+### `Entity Agony:getNearestEnemy(Entity sourceEnt, *table whiteList, *table blackList)`
 Takes a source Entity and two optional tables, a `blackList` and a `whiteList`. Each entry of a list consists of an EntityType.   
 For Example:   
 ```Lua
@@ -34,9 +34,9 @@ mode = "only_same_ent"
 All currently available modes:
 `only_same_ent`: The function will only return the nearest entity that has the same Type, Variant and SubType as the source.   
 Returns the nearest entity to another entity or, if there is none, the source Entity.
-### `Entity Agony:getFurthestEnemy(Entity sourceEnt, table whiteList, table blackList)`
+### `Entity Agony:getFurthestEnemy(Entity sourceEnt, *table whiteList, *table blackList)`
 Same as [`Agony:getNearestEnemy()`](#entity-agonygetnearestenemyentity-sourceent-table-whitelist-table-blacklist), but returns the furthest away entity.
-### `Agony:AnimGiantBook(string bookSprite, string animName, string customAnm2)`
+### `Agony:AnimGiantBook(string bookSprite, string animName, *string customAnm2)`
 Plays a Giant Book animation.   
 Takes the sprite's filename, the name of the animation that should be played and optionally the name of a anm2 file (uses `giantbook.anm2` if it's not specified).   
 All files that are used need to be in `/resources/gfx/ui/giantbook/`. If they are in a different folder that is in that directory, it needs to be specifies in the argument.
@@ -45,7 +45,7 @@ For Example:
 Agony:AnimGiantBook("examplefolder/examplefile.png", "example", "custom.anm2")
 ```
 This will play the `example` animation from `/resources/gfx/ui/giantbook/custom.anm2` with `/resources/gfx/ui/giantbook/examplefolder/examplefile.png` as the sprite.
-### `Sprite, int Agony:addToRender(string anm2, string animName, Vector pos, int fps)`
+### `Sprite, int Agony:addToRender(string anm2, string animName, *Vector pos, *int fps)`
 Adds an animation to the render queue.
 Takes a path to an animation file and an animation name. Optional arguments is the position and the fps.
 Position defaults to `Vector(0,0)` and the fps to `60`.   
@@ -61,3 +61,10 @@ Adds `flags` to `flagSource` and returns the value.
 Checks if `flagSource` has `flags`.
 ### `int Agony:ClearFlags(int flagSource, int flags)`
 Removes `flags` from `flagSource` and returns the value.
+### `string Agony:getItemGfxFromId(int CollectibleType)`
+Returns the path of the collectible sprite of the item with `CollectibleType` as its id.
+### `Agony:loadCustomPedestal(Entity Pedestal, int Type, *table data, *int index)`
+Takes an entity, which should have an id like `5.100.x` or else it wouldn't be a pedestal, and a `Type`.   
+The `Type` equals to the frame of the the `Alternates` animation that will be played from `gfx/Items/Pick Ups/Pedestals/animation.anm2`. For easier readable code, the enum `Agony.Pedestals` has entries for these.   
+The optional arguments are a table that'll get written to the pedestal's `EntityData` and an `index` that can be given if you need to target a specific entry in the `pedestalsToRender` table.   
+The `Pedestal`, its `EntityData` and it's `type` are added to the `pedestalsToRender` table to reload the custom animation if it gets unloaded e.g. when a different item is placed on it by the player. 
