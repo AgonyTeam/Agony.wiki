@@ -31,8 +31,10 @@ blackList = {
 mode = "only_same_ent"
 }
 ```
-All currently available modes:
-`only_same_ent`: The function will only return the nearest entity that has the same Type, Variant and SubType as the source.   
+All currently available modes:   
+ - `only_same_ent`: The function will only return the nearest entity that has the same Type, Variant and SubType as the source.   
+ - `only_whitelist`: The function will only return the nearest entities that are in the `whiteList`.   
+
 Returns the nearest entity to another entity or, if there is none, the source Entity.
 ### `Entity Agony:getFurthestEnemy(Entity sourceEnt, *table whiteList, *table blackList)`
 Same as [`Agony:getNearestEnemy()`](#entity-agonygetnearestenemyentity-sourceent-table-whitelist-table-blacklist), but returns the furthest away entity.
@@ -68,3 +70,12 @@ Takes an entity, which should have an id like `5.100.x` or else it wouldn't be a
 The `Type` equals to the frame of the the `Alternates` animation that will be played from `gfx/Items/Pick Ups/Pedestals/animation.anm2`. For easier readable code, the enum `Agony.Pedestals` has entries for these.   
 The optional arguments are a table that'll get written to the pedestal's `EntityData` and an `index` that can be given if you need to target a specific entry in the `pedestalsToRender` table.   
 The `Pedestal`, its `EntityData` and it's `type` are added to the `pedestalsToRender` table to reload the custom animation if it gets unloaded e.g. when a different item is placed on it by the player. 
+### `Agony:TransformationUpdate(EntityPlayer player, table trans, table data, boolean hasCostume)`
+Typically called in a `MC_POST_PLAYER_UPDATE` callback.
+Takes the `player`, the `trans` table containing the `costumeID`, `hasItem`, `requireditems` and `Items` variables, the `data` table which contains the `saveData` table and a boolean value `hasCostume`.   
+If more than 2 items from the `trans.requireditems` table are in the `player`'s possession, it'll spawn a poof effect and add a `NullCostume` with the id from `trans.costumeID` to the `player`, unless `hasCostume` equals `false`.   
+`hasCostume` is used in case the code is already done, but the costume doesn't exists yet to avoid errors.
+### `Vector Agony:calcEntVel(Entity ent, Entity target, float mul)`
+Takes the `ent` whose velocity should be updated, a `target` which the `ent` will try to go to and a `mul` that is the speed of the `ent`.   
+Unlike `Agony:calcTearVel()` this function makes sure that knockback and the fear status effect work.   
+Returns a the velocity as a `Vector`.
