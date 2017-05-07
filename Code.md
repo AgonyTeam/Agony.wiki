@@ -53,7 +53,7 @@ Takes a path to an animation file and an animation name. Optional arguments is t
 Position defaults to `Vector(0,0)` and the fps to `60`.   
 Returns a Sprite and the index of the animation in the queue.
 ### `Agony:dataCopy(data originData, data targetData)`
-Copies `SpecialOne` and `RigidMind` variables from `originData` to `targetData`.
+Copies all variables from `originData` to `targetData`.
 ### `table Agony:getCurrentItems(*table pool)`
 Takes an optional table with itemIds.   
 Returns all items the player currently has. If a `pool` was given, it'll only return items that are also in the `pool`.
@@ -79,3 +79,45 @@ If more than 2 items from the `trans.requireditems` table are in the `player`'s 
 Takes the `ent` whose velocity should be updated, a `target` which the `ent` will try to go to and a `mul` that is the speed of the `ent`.   
 Unlike `Agony:calcTearVel()` this function makes sure that knockback and the fear status effect work.   
 Returns a the velocity as a `Vector`.
+### `Agony:addPickup(int type, int var, int sub, *function pickupF, *function spawnF, *function updateF)`
+Takes the type information (`type`, `var`iant, `sub`type) of the custom pick up and three optional functions.   
+
+`pickupF` is called when the player is close enough to the entity. Proximity detection, entity removal and animation is handled automatically, so this function only needs to contain additional code like e.g. playing a sound.   
+This function can take a few arguments:   
+- `player`: `EntityPlayer` object   
+- `sound`: `SFXManager` object   
+- `data`: EntityData of the PickUp   
+- `sprite`: `Sprite` object of the PickUp   
+- `ent`: the PickUp as an `Entity` object   
+
+Example:   
+```Lua
+function example:onPickup(player, sound, data, sprite, ent)
+    --do something
+    sound:Play(SoundEffect.SOUND_BOSS2_BUBBLES, 1, 0, false, 1)
+    player:AnimateHappy()
+end
+```
+
+`spawnF` is called for every entity in the room that does not match the type information of the current pickup and has just appeared.   
+This function can take two arguments:   
+- `ent`: 'Entity' object of the Entity   
+- `rng`: 'RNG' object of the Entity (DropRNG)   
+
+Example:
+```Lua
+function example:replacePickup(ent, rng)
+	if ent.Type == EntityType.ENTITY_PICKUP and ent.Variant == PickupVariant.PICKUP_COIN and ent.SubType ~= CoinSubType.AGONY_EXAMPLE and ent:GetSprite():IsPlaying("Appear") and rng:RandomFloat() <= (1/22) then
+		Isaac.Spawn(ent.Type, ent.Variant, CoinSubType.AGONY_EXAMPLE, ent.Position, ent.Velocity, nil)
+		ent:Remove()
+	end	
+end
+```
+
+`updateF` gets called every frame for every PickUp of the specified type.   
+Takes the same arguments as `pickupF`. For examples, see `pickupF`.
+
+Then, to add the custom pickup, at the end of the pickup's lua file do:   
+```Lua
+Agony:addPickup(EntityType.ENTITY_PICKUP, PickupVariant.PICKUP_COIN, CoinSubType.AGONY_EXAMPLE, example.opPickup, example.replacePickup, nil)
+```
