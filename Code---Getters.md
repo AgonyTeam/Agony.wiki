@@ -31,7 +31,8 @@ Returns the path of the collectible sprite of the item with `CollectibleType` as
 Takes an optional table with itemIds.   
 Returns all items the player currently has. If a `pool` was given, it'll only return items that are also in the `pool`.
 ***
-
+#### `int Agony:getCurrTime()`
+Returns the `dfTime` variable. An int that counts from 0 at game start, increasing by 1 every frame.
 
 ## Deprecated soon
 `table Agony:getEternalsList()` - Returns the `EternalsList` table.
