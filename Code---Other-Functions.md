@@ -28,6 +28,33 @@ The `Type` equals to the frame of the the `Alternates` animation that will be pl
 The optional arguments are a table that'll get written to the pedestal's `EntityData` and an `index` that can be given if you need to target a specific entry in the `pedestalsToRender` table.   
 The `Pedestal`, its `EntityData` and it's `type` are added to the `pedestalsToRender` table to reload the custom animation if it gets unloaded e.g. when a different item is placed on it by the player.
 *** 
+### TearProj Functs
+_Because nicalis failed to make `EntityNPC::FireProjectiles()` work, we had to write a custom collision detection for `EntityTear` objects and use those as enemy projectiles._
+#### `Agony:TearConf()`
+Returns a table with the following values:   
+```Lua
+	t.TearFlags = 0
+	t.SpawnerEntity = nil
+	t.Height = -23 --default height
+	t.FallingAcceleration = 0
+	t.FallingSpeed = 0
+	t.Color = Color(1,1,1,1,0,0,0)
+	t.Data = {} --entity data
+	t.Scale = 1 --goes in 1/6 steps for the bigger tearsprite
+	t.Functions = {} --supported functions are onDeath, onUpdate and onHit
+```
+#### `Agony:fireTearProj(var, sub, pos, vel, tearConf)`
+Takes a tear variant `var`, tear subtype `sub`, a firing position `pos`, a velocity `vel` and a `tearConf` table containing other tear parameters.   
+Spawns a tearProj according to the passed parameters.
+#### `Agony:fireMonstroTearProj(var, sub, pos, vel, tearConf, num, rng)`
+Takes the same arguments as `Agony:fireTearProj()` with addition to an int `num` and an RNG object `rng`.
+Spawns `num` tearProjectiles with randomly rotated velocities, sizes and fallingspeeds. Randomized using the passed `rng`.
+#### `Agony:fireIpecacTearProj(var, sub, pos, vel, tearConf)`
+Takes the same arguments as `Agony:fireTearProj()`.   
+Spawns an explosive Ipecac tearProj.
+#### `Agony:fireHomingTearProj(var, sub, pos, vel, tearConf)`
+Takes the same arguments as `Agony:fireTearProj()`.   
+Spawns a homing tearProj. Homes to the nearest player from the tear's position.
 ## Utility & Calculation shortcut functs
 #### `Agony:dataCopy(data originData, data targetData)`
 Copies all variables from `originData` to `targetData`.
