@@ -50,4 +50,12 @@ Returns a Sprite and the index of the animation in the queue.
 ***
 #### `Agony:AddEternal(int EntityType, int Variant, string Name)`  _**!!Probably reworked soon!!**_
 Adds an entry to the `EternalsList` table.
+***
+#### `Agony:addDelayedFunction(time, func, data, *cancelOnRoomChange)`
+Adds a `func` to the `delayedFunctions` table. `func(data)` will be run when `dfTime` is equal to `time`.   
+Optionally the function trigger can be canceled when entering a new room by passing `true` for `cancelOnRoomChange`.
+***
+#### `Agony:addHelperCallback(callbackType, func, arg)`
+Runs 'func' when `callbackType` is triggered. 'arg' can be specified to only call on specific conditions of the callback.   
+See _[[Helper Callbacks|Helper Callbacks]]_ for a list of all available callbacks.
 ## Deprecated Soon
