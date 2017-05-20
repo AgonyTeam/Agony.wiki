@@ -10,5 +10,5 @@
 ***
 ![](http://i.imgur.com/QfCArz7.png) [[Other|Other]]  
 ***
-![](https://hydra-media.cursecdn.com/bindingofisaacrebirth.gamepedia.com/e/eb/Red_Patch_Icon.png) [[Code|Code]]  
+![](https://hydra-media.cursecdn.com/bindingofisaacrebirth.gamepedia.com/e/eb/Red_Patch_Icon.png) [[Code|CodeHome]]  
 ***
