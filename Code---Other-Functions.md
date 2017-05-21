@@ -46,20 +46,29 @@ Returns a table with the following values:
 #### `Agony:fireTearProj(var, sub, pos, vel, tearConf)`
 Takes a tear variant `var`, tear subtype `sub`, a firing position `pos`, a velocity `vel` and a `tearConf` table containing other tear parameters.   
 Spawns a tearProj according to the passed parameters.
-#### `Agony:fireMonstroTearProj(var, sub, pos, vel, tearConf, num, rng)`
-Takes the same arguments as `Agony:fireTearProj()` with addition to an int `num` and an RNG object `rng`.
-Spawns `num` tearProjectiles with randomly rotated velocities, sizes and fallingspeeds. Randomized using the passed `rng`.
-#### `Agony:fireIpecacTearProj(var, sub, pos, vel, tearConf)`
-Takes the same arguments as `Agony:fireTearProj()`.   
-Spawns an explosive Ipecac tearProj.
-#### `Agony:fireHomingTearProj(var, sub, pos, vel, tearConf)`
-Takes the same arguments as `Agony:fireTearProj()`.   
-Spawns a homing tearProj. Homes to the nearest player from the tear's position.
+#### `Agony:fireMonstroTearProj(var, sub, pos, vel, tearConf, num, rng, *overrideConf)`
+Takes the same arguments as `Agony:fireTearProj()` with addition to an int `num`, an RNG object `rng` and optionally an `overrideConf` table.
+Spawns `num` tearProjectiles with randomly rotated velocities, sizes and fallingspeeds. Randomized using the passed `rng`.   
+`overrideConf` can be used to override the default values of a monstro-like shot.
+#### `Agony:fireIpecacTearProj(var, sub, pos, vel, tearConf, *overrideConf)`
+Takes the same arguments as `Agony:fireTearProj()` and an optional `overrideConf` table.   
+Spawns an explosive Ipecac tearProj.   
+`overrideConf` can be used to override the default values of a ipecac-like shot.
+#### `Agony:fireHomingTearProj(var, sub, pos, vel, tearConf, *overrideConf)`
+Takes the same arguments as `Agony:fireTearProj()` and an optional `overrideConf` table.   
+Spawns a homing tearProj. Homes to the nearest player from the tear's position.   
+`overrideConf` can be used to override the default values of a homing shot.
+***
+#### `Agony:makeSplat(Vector pos, int var, float size, *Entity ent)`
+Spawns a circle of effects of the variant `var` at the position `pos`. `size` determines the size of the circle.
+`ent` can be specified as the the spawner.   
+This is the most useful if `var` is the variant of a creep effect.   
+_**!Do NOT make `size` too high!**_
 ## Utility & Calculation shortcut functs
 #### `Agony:dataCopy(data originData, data targetData)`
 Copies all variables from `originData` to `targetData`.
 ***
-#### `Agony:calcTearVel(Vector sourcePos, Vector targetPos, float multiplier)`
+#### `Vector Agony:calcTearVel(Vector sourcePos, Vector targetPos, float multiplier)`
 Returns a `Vector` pointing from `sourcePos` to `targetPos` with a length of `multiplier`.
 ***
 #### `Vector Agony:calcEntVel(Entity ent, Entity target, float mul)`
