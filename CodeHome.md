@@ -6,3 +6,5 @@ Functions that usually just return (_get_) something e.g. a list of all items th
 ***
 ### [[Other Functions|Code - Other Functions]]
 All other functions used for utility, calculation and "to do something specific".
+***
+### [[Room Fairness System|Room Fairness System]]
